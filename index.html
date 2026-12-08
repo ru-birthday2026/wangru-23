@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0710">
+<title>王茹 · 第 23 个生日</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    min-height:100%;
+    background-color:#0a0710;
+    background-image:
+      radial-gradient(120% 80% at 50% -10%,rgba(255,190,210,.20),transparent 60%),
+      radial-gradient(90% 70% at 90% 110%,rgba(150,120,255,.18),transparent 60%);
+    color:#fff;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    display:flex;flex-direction:column;align-items:center;
+    padding:calc(38px + env(safe-area-inset-top)) 20px calc(30px + env(safe-area-inset-bottom));
+    overflow-x:hidden;position:relative;
+  }
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:
+      radial-gradient(1.4px 1.4px at 12% 18%,rgba(255,255,255,.85),transparent),
+      radial-gradient(1.2px 1.2px at 78% 12%,rgba(255,240,220,.8),transparent),
+      radial-gradient(1.6px 1.6px at 36% 42%,rgba(255,255,255,.7),transparent),
+      radial-gradient(1.2px 1.2px at 88% 56%,rgba(255,220,240,.8),transparent),
+      radial-gradient(1.5px 1.5px at 22% 74%,rgba(255,255,255,.7),transparent),
+      radial-gradient(1.2px 1.2px at 64% 86%,rgba(255,235,215,.75),transparent),
+      radial-gradient(1.1px 1.1px at 46% 8%,rgba(255,255,255,.6),transparent),
+      radial-gradient(1.3px 1.3px at 8% 52%,rgba(255,225,235,.6),transparent);
+    animation:twinkle 6s ease-in-out infinite alternate;
+  }
+  @keyframes twinkle{from{opacity:.55}to{opacity:1}}
+
+  main{position:relative;z-index:1;width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center}
+  .kicker{font-size:10px;letter-spacing:.42em;color:rgba(255,214,224,.62);text-transform:uppercase}
+  h1{
+    margin-top:16px;text-align:center;
+    font-family:"Songti SC","STSong","SimSun","Noto Serif SC",serif;
+    font-size:clamp(28px,8.6vw,44px);font-weight:600;letter-spacing:.08em;line-height:1.5;
+    background:linear-gradient(100deg,#fff7e6,#ffd2b0 45%,#ffe9d2 90%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 26px rgba(255,180,150,.28));
+  }
+  .sub{margin-top:14px;text-align:center;font-size:13px;letter-spacing:.16em;color:rgba(255,236,240,.66)}
+  .heart{font-size:26px;color:rgba(255,190,205,.85);margin-bottom:18px;animation:beat 2.4s ease-in-out infinite}
+  @keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.14)}24%{transform:scale(1)}36%{transform:scale(1.1)}48%{transform:scale(1)}}
+
+  .cards{margin-top:clamp(28px,6vh,48px);width:100%;display:flex;flex-direction:column;gap:16px}
+  .gift{
+    position:relative;display:block;text-decoration:none;color:inherit;
+    border-radius:20px;padding:22px 20px 20px;
+    background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.035));
+    border:1px solid rgba(255,222,232,.18);
+    box-shadow:0 18px 44px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,240,244,.16);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+    overflow:hidden;
+  }
+  .gift:active{transform:scale(.985)}
+  @media(hover:hover){.gift:hover{transform:translateY(-3px);border-color:rgba(255,222,232,.34);box-shadow:0 24px 60px rgba(0,0,0,.55)}}
+  .gift .tag{display:flex;align-items:center;justify-content:space-between}
+  .gift .tag span:first-child{font-size:10px;letter-spacing:.32em;color:rgba(255,208,220,.6)}
+  .gift .tag span:last-child{font-size:11px;color:rgba(255,220,190,.5);letter-spacing:.12em}
+  .gift h2{
+    margin-top:12px;font-family:"Songti SC","STSong","SimSun","Noto Serif SC",serif;
+    font-size:clamp(19px,5.4vw,23px);font-weight:600;letter-spacing:.06em;color:#fff5ee;
+  }
+  .gift p{margin-top:10px;font-size:12.5px;line-height:1.95;color:rgba(255,230,236,.74);letter-spacing:.03em}
+  .gift .go{
+    margin-top:16px;display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;letter-spacing:.22em;color:#2a1a16;
+    padding:10px 20px;border-radius:999px;
+    background:linear-gradient(140deg,#ffe6c6,#ffc9b4);
+    box-shadow:0 8px 22px rgba(255,170,140,.22);
+  }
+  .gift.b .go{background:linear-gradient(140deg,#ffd9e4,#c9b8ff);box-shadow:0 8px 22px rgba(190,160,255,.22)}
+  .gift.b h2{color:#fff3f6}
+
+  footer{
+    position:relative;z-index:1;margin-top:clamp(30px,7vh,56px);text-align:center;
+    font-size:11px;letter-spacing:.22em;color:rgba(255,220,228,.42);line-height:2;
+  }
+</style>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main>
+    <div class="heart" aria-hidden="true">♡</div>
+    <span class="kicker">A LITTLE SURPRISE FOR WANG RU</span>
+    <h1>王茹，<br>第 23 个生日</h1>
+    <p class="sub">两份惊喜，选一份先拆开吧</p>
+
+    <div class="cards">
+      <a class="gift a" href="https://ru-birthday2026.github.io/wangru-birthday/?v=3">
+        <div class="tag"><span>VERSION 01</span><span>A LITTLE UNIVERSE</span></div>
+        <h2>星河版 · 爱心与蛋糕</h2>
+        <p>64 张祝福卡慢慢拼成一颗心，拖开卡片能看到每一句；还有照片里的祝福，和一座可以自己组装的星河蛋糕。</p>
+        <span class="go">打开星河版 <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="gift b" href="https://ru-birthday2026.github.io/birthday-card/">
+        <div class="tag"><span>VERSION 02</span><span>PARTICLES OF LIGHT</span></div>
+        <h2>粒子版 · 礼盒与蜡烛</h2>
+        <p>3-2-1 倒计时之后，亲手拆开一个白蓝色礼盒；彩虹粒子蛋糕、一圈小熊，三张照片一页一句祝福。</p>
+        <span class="go">打开粒子版 <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+
+    <footer>
+      生日的每一秒，都值得被记住 ✨
+    </footer>
+  </main>
+</body>
+</html>
